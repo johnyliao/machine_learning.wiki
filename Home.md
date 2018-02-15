@@ -1,4 +1,1 @@
-Welcome to the machine_learning wiki!
-* VGG
-* Inception
-* GAN
+Sample Code Repository (Reference)
